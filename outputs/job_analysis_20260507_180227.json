@@ -1,0 +1,28 @@
+{
+  "required_skills": [
+    "Machine Learning",
+    "Data Analysis",
+    "Programming",
+    "Statistical Modeling",
+    "Mathematics",
+    "Problem Solving"
+  ],
+  "tools_and_technologies": [
+    "Python",
+    "Scikit-Learn",
+    "TensorFlow",
+    "PyTorch",
+    "Pandas",
+    "NumPy",
+    "Git"
+  ],
+  "experience_level": "Internship (3\u20136 Months)",
+  "key_responsibilities": [
+    "Assist in the development and implementation of machine learning models",
+    "Perform data collection, cleaning, and preprocessing",
+    "Conduct research on state-of-the-art machine learning algorithms",
+    "Collaborate with the engineering team to deploy models",
+    "Document experiments and report findings"
+  ],
+  "job_match_score": 0
+}

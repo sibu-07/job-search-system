@@ -1,0 +1,24 @@
+{
+  "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Logistic regression",
+    "K Means Clustering",
+    "Time series analysis",
+    "Binary search",
+    "API Automation",
+    "UI Automation",
+    "Agile methodologies"
+  ],
+  "tools_and_technologies": [
+    "Python"
+  ],
+  "experience_level": "5 Years",
+  "key_responsibilities": [
+    "Designing and automating test solutions for API and UI workloads",
+    "Troubleshooting production issues",
+    "Ensuring high-quality releases in an Agile environment",
+    "Implementing algorithms and ML models"
+  ],
+  "job_match_score": 0
+}

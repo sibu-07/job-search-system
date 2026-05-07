@@ -1,0 +1,30 @@
+{
+  "required_skills": [
+    "Software Testing",
+    "Automation Testing",
+    "Quality Assurance (QA)",
+    "Mobile Testing",
+    "Web Testing",
+    "API Testing",
+    "Regression Testing"
+  ],
+  "tools_and_technologies": [
+    "Selenium",
+    "Cypress",
+    "Appium",
+    "Jira",
+    "Postman",
+    "SQL",
+    "CI/CD Pipelines",
+    "Git"
+  ],
+  "experience_level": "Mid-level",
+  "key_responsibilities": [
+    "Develop and maintain automated test scripts for a highly personalized digital health platform",
+    "Ensure software reliability and performance for telenutrition and foodcare solutions",
+    "Identify, document, and track software defects and bugs",
+    "Collaborate with Registered Dietitians and engineering teams to validate health outcome features",
+    "Perform end-to-end testing for member-facing applications across employer and Medicaid plans"
+  ],
+  "job_match_score": 0
+}
